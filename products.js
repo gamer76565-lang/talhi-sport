@@ -65,7 +65,7 @@ window.STORE = {
         "images/61de13a44ag.jpg"
       ],
       "image": "images/6f1be52445ps.jpg",
-      "soldOut": false,
+      "soldOut": true,
       "badge": "new",
       "code": "01",
       "desc": {
