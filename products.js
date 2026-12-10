@@ -25,24 +25,6 @@ window.STORE = {
       "ar": "أطقم كاملة",
       "en": "Full sets",
       "icon": "🏆"
-    },
-    {
-      "id": "jackets",
-      "ar": "جاكيتات",
-      "en": "Jackets",
-      "icon": "🧥"
-    },
-    {
-      "id": "pants",
-      "ar": "بناطيل",
-      "en": "Pants",
-      "icon": "👖"
-    },
-    {
-      "id": "winter",
-      "ar": "شتوي",
-      "en": "Winter",
-      "icon": "❄️"
     }
   ],
   "products": [
@@ -1392,6 +1374,20 @@ window.STORE = {
       "value": 10,
       "min": 0,
       "active": true
+    }
+  ],
+  "brands": [
+    {
+      "name": "ON",
+      "logo": ""
+    },
+    {
+      "name": "adidas",
+      "logo": "images/7930f89029vw.png"
+    },
+    {
+      "name": "Nike",
+      "logo": ""
     }
   ]
 };

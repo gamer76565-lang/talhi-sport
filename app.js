@@ -8,6 +8,7 @@
   S.pages = S.pages || {};
   S.reviews = Array.isArray(S.reviews) ? S.reviews : [];
   S.coupons = Array.isArray(S.coupons) ? S.coupons : [];
+  S.brands = Array.isArray(S.brands) ? S.brands : [{ name: "ON" }, { name: "adidas" }, { name: "Nike" }];
   if (!Array.isArray(S.phones)) S.phones = ["0925788834", "0915788834"];
   const DEF_PAGES = {
     about: { ar: "الطلحي سبورت متجر ترنقات رياضية شبابية رجالية بطابع عصري. نختار لك أقوى التصاميم والخامات المريحة لتتحرك بثقة وأناقة. اطلب من الموقع ونتواصل معك لتأكيد طلبك وتوصيله.", en: "Talhi Sport is a store for modern men's youth tracksuits. We pick the sharpest designs and the most comfortable fabrics. Order from the website and we will contact you to confirm and deliver your order." },
@@ -225,6 +226,15 @@
   $("#cpBtn").onclick = applyCoupon;
   $("#cpIn").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); applyCoupon(); } });
 
+
+  /* ماركات الواجهة */
+  function renderBrands() {
+    const list = (S.brands || []).filter((b) => b && (b.name || b.logo));
+    const box = $("#bhGrid"); if (!box) return;
+    box.parentNode.hidden = !list.length;
+    box.innerHTML = list.map((b) => `<div class="bh-item">${b.logo ? `<img src="${esc(b.logo)}" alt="${esc(b.name || "")}" loading="lazy">` : `<b>${esc(b.name)}</b>`}</div>`).join("");
+  }
+
   function applyLang() {
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
@@ -252,7 +262,7 @@
     $("#copy").textContent = "© " + new Date().getFullYear() + " " + S.name[lang];
     $("#area").placeholder = t("areaPh").replace("{c}", localName());
     updatePlaceUI(); renderPay();
-    renderCats(); renderFilters(); renderStrip(); renderGrid(); renderCart(); renderReviews();
+    renderBrands(); renderCats(); renderFilters(); renderStrip(); renderGrid(); renderCart(); renderReviews();
     if (pmId !== null) renderModal();
   }
 
@@ -654,7 +664,7 @@
   async function submitOrder(form, v) {
     const btn = $("#sendBtn");
     btn.disabled = true; btn.textContent = t("sending");
-    const id = "BR-" + new Date().toISOString().slice(2, 10).replace(/-/g, "") + "-" + Math.floor(1000 + Math.random() * 9000);
+    const id = "TS-" + new Date().toISOString().slice(2, 10).replace(/-/g, "") + "-" + Math.floor(1000 + Math.random() * 9000);
     const items = cart.map((i) => { const p = prod(i.id); return { name: p.name.ar + (p.code ? " — كود " + p.code : ""), size: i.size, color: i.color || "", qty: i.qty, price: p.price, total: p.price * i.qty }; });
     const cs = couponState(), disc = cs.discount;
     const order = {
