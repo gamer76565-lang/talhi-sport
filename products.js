@@ -11,7 +11,7 @@ window.STORE = {
   },
   "hero": {
     "title": {
-      "ar": "ترنقات رياضية بأقوى التصاميم",
+      "ar": "اطقم رياضية بأقوى التصاميم",
       "en": "Men's tracksuits in the boldest designs"
     },
     "sub": {
@@ -47,7 +47,7 @@ window.STORE = {
         "images/61de13a44ag.jpg"
       ],
       "image": "images/6f1be52445ps.jpg",
-      "soldOut": true,
+      "soldOut": false,
       "badge": "new",
       "code": "01",
       "desc": {
@@ -1343,11 +1343,11 @@ window.STORE = {
   },
   "messenger": "",
   "announce": {
-    "ar": "شحن مجاني للطلبات فوق 250 د.ل 🚚 · كود الخصم TALHI10",
+    "ar": "شحن مجاني للطلبات فوق 300د.ل 🚚 · كود الخصم TALHI10",
     "en": "Free delivery over 250 LYD 🚚 · Coupon TALHI10"
   },
   "freeDelivery": {
-    "min": 250
+    "min": 300
   },
   "social": {
     "facebook": "",
