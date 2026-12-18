@@ -4,7 +4,7 @@ window.STORE = {
     "ar": "الطلحي سبورت",
     "en": "Talhi Sport"
   },
-  "whatsapp": "218910000000",
+  "whatsapp": "",
   "currency": {
     "ar": "د.ل",
     "en": "LYD"
@@ -1355,7 +1355,7 @@ window.STORE = {
   },
   "pages": {
     "about": {
-      "ar": "الطلحي سبورت متجر ترنقات رياضية شبابية رجالية بطابع عصري. نختار لك أقوى التصاميم والخامات المريحة لتتحرك بثقة وأناقة. اطلب من الموقع ونتواصل معك لتأكيد طلبك وتوصيله.",
+      "ar": "الطلحي سبورت متجر ملابس رياضية شبابية رجالية بطابع عصري. نختار لك أقوى التصاميم والخامات المريحة لتتحرك بثقة وأناقة. اطلب من الموقع ونتواصل معك لتأكيد طلبك وتوصيله.",
       "en": "Talhi Sport is a store for modern men's youth tracksuits. We pick the sharpest designs and the most comfortable fabrics. Order from the website and we will contact you to confirm and deliver your order."
     },
     "policy": {
@@ -1364,18 +1364,10 @@ window.STORE = {
     }
   },
   "phones": [
-    "0910000000"
+    "0925788834"
   ],
   "reviews": [],
-  "coupons": [
-    {
-      "code": "TALHI10",
-      "type": "percent",
-      "value": 10,
-      "min": 0,
-      "active": true
-    }
-  ],
+  "coupons": [],
   "brands": [
     {
       "name": "ON",
