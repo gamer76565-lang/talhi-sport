@@ -1343,7 +1343,7 @@ window.STORE = {
   },
   "messenger": "",
   "announce": {
-    "ar": "شحن مجاني للطلبات فوق 300د.ل 🚚 · كود الخصم TALHI10",
+    "ar": "شحن مجاني للطلبات فوق 350د.ل 🚚",
     "en": "Free delivery over 250 LYD 🚚 · Coupon TALHI10"
   },
   "freeDelivery": {
