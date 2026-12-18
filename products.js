@@ -4,7 +4,7 @@ window.STORE = {
     "ar": "الطلحي سبورت",
     "en": "Talhi Sport"
   },
-  "whatsapp": "",
+  "whatsapp": "218925788834",
   "currency": {
     "ar": "د.ل",
     "en": "LYD"
