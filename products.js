@@ -37,7 +37,6 @@ window.STORE = {
       "price": 155,
       "oldPrice": 195,
       "sizes": [
-        "L",
         "XL",
         "XXL"
       ],
@@ -103,8 +102,7 @@ window.STORE = {
       "oldPrice": 195,
       "sizes": [
         "L",
-        "XL",
-        "XXL"
+        "XL"
       ],
       "emoji": "🏅",
       "images": [
